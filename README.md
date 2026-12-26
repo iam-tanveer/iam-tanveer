@@ -5,10 +5,10 @@
 
   <h1>Tanveer Singh</h1>
 
-  <p><sub><em>Computer Science, Physics &amp; Philosophy · MacEwan University · Edmonton, AB</em></sub></p>
+  <p><sub><em>Computer Science · Physics · Philosophy · Edmonton, AB</em></sub></p>
 
   <p>
-    <a href="https://iamtanveer.me"><img src="https://img.shields.io/badge/iamtanveer.me-161B22?style=for-the-badge&amp;logo=safari&amp;logoColor=7AA2F7" alt="iamtanveer.me" /></a>&nbsp;<a href="mailto:tanveer527@outlook.com"><img src="https://img.shields.io/badge/email-161B22?style=for-the-badge&amp;logo=maildotru&amp;logoColor=7AA2F7" alt="Email" /></a>
+    <a href="https://iamtanveer.me"><img src="https://img.shields.io/badge/iamtanveer.me-16A34A?style=for-the-badge&amp;logo=safari&amp;logoColor=white" alt="iamtanveer.me" /></a>&nbsp;<a href="mailto:tanveer527@outlook.com"><img src="https://img.shields.io/badge/email-0EA5E9?style=for-the-badge&amp;logo=maildotru&amp;logoColor=white" alt="Email" /></a>&nbsp;<img src="https://img.shields.io/badge/MacEwan_University-6366F1?style=for-the-badge&amp;logo=academia&amp;logoColor=white" alt="MacEwan University" />
   </p>
 </div>
 
@@ -16,17 +16,23 @@
 
 <table>
   <tr>
-    <td width="56%" valign="top">
+    <td width="54%" valign="top">
       <h3>About</h3>
-      <p><em>"Studying CS and Physics side by side got me interested in how mathematical models behave when they meet messy real-world data."</em></p>
+      <p>Studying CS &amp; Physics side by side got me curious about how mathematical models behave when they meet messy real-world data.</p>
       <ul>
-        <li><b>Studying:</b> B.Sc. Computer Science, Minor in Physics</li>
-        <li><b>Focus:</b> Applied ML, computer vision &amp; quantitative systems</li>
-        <li><b>Campus:</b> MacEwan University Philosophy Club</li>
-        <li><b>Portfolio:</b> <a href="https://iamtanveer.me">iamtanveer.me</a></li>
+        <li>🎓 <b>B.Sc. Computer Science</b> (Physics Minor) @ MacEwan</li>
+        <li>🧠 Building <b>applied ML</b>, <b>computer vision</b> &amp; <b>quant systems</b></li>
+        <li>💭 Member of the <b>MacEwan Philosophy Club</b></li>
+        <li>🌐 Portfolio &amp; live demos at <a href="https://iamtanveer.me"><b>iamtanveer.me</b></a></li>
       </ul>
+      <p>
+        <img src="https://img.shields.io/badge/Applied_ML-10B981?style=flat-square" alt="Applied ML" />
+        <img src="https://img.shields.io/badge/Computer_Vision-0EA5E9?style=flat-square" alt="Computer Vision" />
+        <img src="https://img.shields.io/badge/Quant_Systems-8B5CF6?style=flat-square" alt="Quant Systems" />
+        <img src="https://img.shields.io/badge/Philosophy-F59E0B?style=flat-square" alt="Philosophy" />
+      </p>
     </td>
-    <td width="44%" valign="top" align="center">
+    <td width="46%" valign="top" align="center">
       <h3>Stack</h3>
       <br>
       <picture>
@@ -35,7 +41,13 @@
         <img src="https://skillicons.dev/icons?i=py%2Cjs%2Cts%2Cc%2Creact%2Cvite%2Ctailwind%2Cfastapi%2Csklearn%2Copencv%2Cgit%2Cpostgres&amp;perline=4&amp;theme=dark" alt="Tech Stack" />
       </picture>
       <br><br>
-      <sub><code>numpy · scipy · mediapipe · heartpy · recharts</code></sub>
+      <p>
+        <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&amp;logo=numpy&amp;logoColor=4DABCF" alt="NumPy" />
+        <img src="https://img.shields.io/badge/SciPy-0C55A5?style=flat-square&amp;logo=scipy&amp;logoColor=white" alt="SciPy" />
+        <img src="https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square" alt="MediaPipe" />
+        <img src="https://img.shields.io/badge/HeartPy-EC4899?style=flat-square" alt="HeartPy" />
+        <img src="https://img.shields.io/badge/Recharts-22C55E?style=flat-square" alt="Recharts" />
+      </p>
     </td>
   </tr>
 </table>
