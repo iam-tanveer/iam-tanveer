@@ -89,9 +89,9 @@ Computer Science student with a Physics minor at **MacEwan University**, explori
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,js,ts,c,react,vite,tailwind,fastapi,sklearn,opencv,git,vscode,postgres&theme=dark">
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,js,ts,c,react,vite,tailwind,fastapi,sklearn,opencv,git,vscode,postgres&theme=light">
-    <img src="https://skillicons.dev/icons?i=py,js,ts,c,react,vite,tailwind,fastapi,sklearn,opencv,git,vscode,postgres&theme=dark" alt="Tech Stack Icons" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cjs%2Cts%2Cc%2Creact%2Cvite%2Ctailwind%2Cfastapi%2Csklearn%2Copencv%2Cgit%2Cvscode%2Cpostgres&amp;theme=dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py%2Cjs%2Cts%2Cc%2Creact%2Cvite%2Ctailwind%2Cfastapi%2Csklearn%2Copencv%2Cgit%2Cvscode%2Cpostgres&amp;theme=light">
+    <img src="https://skillicons.dev/icons?i=py%2Cjs%2Cts%2Cc%2Creact%2Cvite%2Ctailwind%2Cfastapi%2Csklearn%2Copencv%2Cgit%2Cvscode%2Cpostgres&amp;theme=dark" alt="Tech Stack Icons" />
   </picture>
   <p><sub><b>Signal &amp; ML Libraries:</b> NumPy · SciPy · MediaPipe · librosa · HeartPy · Streamlit · Recharts</sub></p>
 </div>
