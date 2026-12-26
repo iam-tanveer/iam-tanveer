@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" width="640" height="340" role="img" aria-label="Confident Speaker — AI Vocal Coaching">
+  <defs>
+    <linearGradient id="cs-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="100%" stop-color="#172033"/>
+    </linearGradient>
+    <radialGradient id="cs-glow" cx="76%" cy="28%" r="55%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bar-grad" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#6366f1"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Arial, sans-serif; }
+    </style>
+  </defs>
+
+  <rect width="640" height="340" rx="14" fill="url(#cs-bg)"/>
+  <rect width="640" height="340" rx="14" fill="url(#cs-glow)"/>
+
+  <!-- Top bar -->
+  <rect x="24" y="22" width="234" height="26" rx="13" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+  <circle cx="38" cy="35" r="3.5" fill="#38bdf8"/>
+  <text x="50" y="39" fill="#cbd5e1" font-size="10.5" letter-spacing="1.2" class="mono">CONFIDENT SPEAKER · HACKED 2026</text>
+
+  <text x="24" y="84" fill="#f8fafc" font-size="24" font-weight="700" class="sans">Real-Time Vocal Coaching</text>
+  <text x="24" y="106" fill="#94a3b8" font-size="12.5" class="sans">MFCC acoustic analysis · Pacing (WPM) · Mic calibration</text>
+
+  <!-- Confidence gauge card -->
+  <g transform="translate(466, 28)">
+    <rect width="150" height="86" rx="12" fill="#0f172a" stroke="#1e293b" stroke-width="1.2"/>
+    <text x="16" y="24" fill="#64748b" font-size="9.5" letter-spacing="1.2" class="mono">CONFIDENCE SCORE</text>
+    <text x="16" y="60" fill="#38bdf8" font-size="32" font-weight="700" class="mono">92%</text>
+    <rect x="16" y="70" width="118" height="5" rx="2.5" fill="#1e293b"/>
+    <rect x="16" y="70" width="108" height="5" rx="2.5" fill="url(#bar-grad)"/>
+  </g>
+
+  <!-- Main audio waveform panel -->
+  <rect x="24" y="132" width="592" height="122" rx="12" fill="#0f172a" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="40" y="154" fill="#64748b" font-size="9.5" letter-spacing="1.2" class="mono">LIVE ACOUSTIC WAVEFORM  //  22.05 kHz · 40 MFCC BANDS</text>
+  <line x1="40" y1="205" x2="600" y2="205" stroke="#1e293b" stroke-width="1"/>
+
+  <!-- Audio bars -->
+  <g fill="url(#bar-grad)">
+    <rect x="44" y="193" width="6" height="24" rx="3" opacity="0.6"/>
+    <rect x="58" y="185" width="6" height="40" rx="3" opacity="0.7"/>
+    <rect x="72" y="175" width="6" height="60" rx="3" opacity="0.85"/>
+    <rect x="86" y="189" width="6" height="32" rx="3" opacity="0.7"/>
+    <rect x="100" y="167" width="6" height="76" rx="3"/>
+    <rect x="114" y="177" width="6" height="56" rx="3" opacity="0.9"/>
+    <rect x="128" y="191" width="6" height="28" rx="3" opacity="0.65"/>
+    <rect x="142" y="171" width="6" height="68" rx="3"/>
+    <rect x="156" y="183" width="6" height="44" rx="3" opacity="0.8"/>
+    <rect x="170" y="165" width="6" height="80" rx="3"/>
+    <rect x="184" y="179" width="6" height="52" rx="3" opacity="0.85"/>
+    <rect x="198" y="187" width="6" height="36" rx="3" opacity="0.75"/>
+    <rect x="212" y="173" width="6" height="64" rx="3" opacity="0.95"/>
+    <rect x="226" y="181" width="6" height="48" rx="3" opacity="0.8"/>
+    <rect x="240" y="195" width="6" height="20" rx="3" opacity="0.55"/>
+    <rect x="254" y="175" width="6" height="60" rx="3" opacity="0.9"/>
+    <rect x="268" y="167" width="6" height="76" rx="3"/>
+    <rect x="282" y="185" width="6" height="40" rx="3" opacity="0.8"/>
+    <rect x="296" y="173" width="6" height="64" rx="3" opacity="0.9"/>
+    <rect x="310" y="163" width="6" height="84" rx="3"/>
+    <rect x="324" y="177" width="6" height="56" rx="3" opacity="0.85"/>
+    <rect x="338" y="189" width="6" height="32" rx="3" opacity="0.7"/>
+    <rect x="352" y="171" width="6" height="68" rx="3" opacity="0.95"/>
+    <rect x="366" y="179" width="6" height="52" rx="3" opacity="0.8"/>
+    <rect x="380" y="191" width="6" height="28" rx="3" opacity="0.65"/>
+    <rect x="394" y="169" width="6" height="72" rx="3"/>
+    <rect x="408" y="183" width="6" height="44" rx="3" opacity="0.8"/>
+    <rect x="422" y="175" width="6" height="60" rx="3" opacity="0.9"/>
+    <rect x="436" y="187" width="6" height="36" rx="3" opacity="0.7"/>
+    <rect x="450" y="171" width="6" height="68" rx="3" opacity="0.95"/>
+    <rect x="464" y="179" width="6" height="52" rx="3" opacity="0.85"/>
+    <rect x="478" y="193" width="6" height="24" rx="3" opacity="0.6"/>
+    <rect x="492" y="175" width="6" height="60" rx="3" opacity="0.9"/>
+    <rect x="506" y="181" width="6" height="48" rx="3" opacity="0.8"/>
+    <rect x="520" y="169" width="6" height="72" rx="3"/>
+    <rect x="534" y="185" width="6" height="40" rx="3" opacity="0.75"/>
+    <rect x="548" y="177" width="6" height="56" rx="3" opacity="0.85"/>
+    <rect x="562" y="189" width="6" height="32" rx="3" opacity="0.65"/>
+    <rect x="576" y="195" width="6" height="20" rx="3" opacity="0.5"/>
+    <rect x="590" y="197" width="6" height="16" rx="3" opacity="0.45"/>
+  </g>
+
+  <!-- Bottom metric chips -->
+  <g transform="translate(24, 272)">
+    <rect width="188" height="46" rx="10" fill="#0f172a" stroke="#1e293b" stroke-width="1"/>
+    <text x="14" y="19" fill="#64748b" font-size="9" letter-spacing="1" class="mono">PACING</text>
+    <text x="14" y="37" fill="#f1f5f9" font-size="14" font-weight="600" class="mono">142 WPM  ·  OPTIMAL</text>
+  </g>
+  <g transform="translate(226, 272)">
+    <rect width="188" height="46" rx="10" fill="#0f172a" stroke="#1e293b" stroke-width="1"/>
+    <text x="14" y="19" fill="#64748b" font-size="9" letter-spacing="1" class="mono">CLASSIFIER</text>
+    <text x="14" y="37" fill="#f1f5f9" font-size="14" font-weight="600" class="mono">Random Forest</text>
+  </g>
+  <g transform="translate(428, 272)">
+    <rect width="188" height="46" rx="10" fill="#0f172a" stroke="#1e293b" stroke-width="1"/>
+    <text x="14" y="19" fill="#64748b" font-size="9" letter-spacing="1" class="mono">FEATURES</text>
+    <text x="14" y="37" fill="#f1f5f9" font-size="14" font-weight="600" class="mono">Mean MFCCs + RMS</text>
+  </g>
+
+  <rect x="0.5" y="0.5" width="639" height="339" rx="14" fill="none" stroke="#1e293b" stroke-width="1"/>
+</svg>

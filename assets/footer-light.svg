@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 80" width="900" height="80" role="img" aria-label="Footer wave divider">
+  <defs>
+    <linearGradient id="fw-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="50%" stop-color="#f1f5f9"/>
+      <stop offset="100%" stop-color="#f8fafc"/>
+    </linearGradient>
+    <linearGradient id="fw-laccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1e3a8a" stop-opacity="0.08"/>
+      <stop offset="50%" stop-color="#2563eb" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#1e3a8a" stop-opacity="0.08"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+  <rect width="900" height="80" rx="12" fill="url(#fw-light)"/>
+  <path d="M 0 38 Q 225 10, 450 38 T 900 38 L 900 80 L 0 80 Z" fill="#e2e8f0" fill-opacity="0.4"/>
+  <path d="M 0 38 Q 225 10, 450 38 T 900 38" fill="none" stroke="url(#fw-laccent)" stroke-width="1.5"/>
+  <path d="M 0 52 Q 225 76, 450 52 T 900 52" fill="none" stroke="#1e3a8a" stroke-opacity="0.16" stroke-width="1.2"/>
+  <text x="450" y="54" fill="#475569" font-size="11" letter-spacing="2" text-anchor="middle" class="mono">BUILT WITH CURIOSITY · EDMONTON, AB</text>
+</svg>
