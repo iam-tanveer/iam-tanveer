@@ -1,44 +1,49 @@
-﻿# Tanveer Singh
+﻿<div align="center">
 
-**Computer Science & Physics** · MacEwan University · Edmonton, AB  
-[iamtanveer.me](https://iamtanveer.me) · [tanveer527@outlook.com](mailto:tanveer527@outlook.com)
+# Tanveer Singh
 
-3rd-year CS student (Physics minor) building applied ML, computer vision, and quantitative software systems—focused on how mathematical models hold up against noisy real-world data.
+<sub><code>computer science &amp; physics · edmonton, ab</code></sub>
 
----
+<br><br>
 
-### Featured Work
-
-#### [NeuroSync](https://github.com/iam-tanveer/NeuroSync) · *NatHacks*
-Real-time EEG/PPG neurofeedback platform classifying focus and stress states from a Muse 2 headband (`Python · FastAPI · scikit-learn · React`).
-
-<a href="https://github.com/iam-tanveer/NeuroSync">
-  <img src="https://raw.githubusercontent.com/iam-tanveer/NeuroSync/main/data/storyboard_neurosync.png" alt="NeuroSync Dashboard" width="100%" />
+<a href="https://iamtanveer.me">
+  <img src="https://img.shields.io/badge/iamtanveer.me-161B22?style=for-the-badge&amp;logo=safari&amp;logoColor=7AA2F7" alt="iamtanveer.me" />
 </a>
+&nbsp;
+<a href="mailto:tanveer527@outlook.com">
+  <img src="https://img.shields.io/badge/email-161B22?style=for-the-badge&amp;logo=maildotru&amp;logoColor=7AA2F7" alt="Email" />
+</a>
+
+</div>
 
 <br>
 
-| Project | Overview | Stack |
-| :--- | :--- | :--- |
-| **[Posture-Helper](https://github.com/iam-tanveer/Posture-Helper)** | Real-time webcam posture monitor tracking neck alignment, slouching, and continuous sitting time with desktop/audio alerts | `Python` `OpenCV` `MediaPipe` |
-| **[iamtanveer.me](https://iamtanveer.me)** ([source](https://github.com/iam-tanveer/iamtanveer)) | Personal engineering portfolio featuring valuation engines, ML calibration, and live telemetry | `React` `Vite` `Tailwind CSS` |
+```yaml
+tanveer:
+  location: Edmonton, AB
+  studying: B.Sc. Computer Science (Physics Minor) @ MacEwan University
+  focus:    [applied-ml, computer-vision, quantitative-systems]
+  site:     https://iamtanveer.me
+```
 
----
+<br>
 
-### Stack
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cjs%2Cts%2Cc%2Creact%2Cvite%2Ctailwind%2Cfastapi%2Csklearn%2Copencv%2Cgit%2Cpostgres&amp;perline=6&amp;theme=dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py%2Cjs%2Cts%2Cc%2Creact%2Cvite%2Ctailwind%2Cfastapi%2Csklearn%2Copencv%2Cgit%2Cpostgres&amp;perline=6&amp;theme=light">
+    <img src="https://skillicons.dev/icons?i=py%2Cjs%2Cts%2Cc%2Creact%2Cvite%2Ctailwind%2Cfastapi%2Csklearn%2Copencv%2Cgit%2Cpostgres&amp;perline=6&amp;theme=dark" alt="Tech Stack" />
+  </picture>
+  <br>
+  <sub><code>numpy · scipy · mediapipe · heartpy · recharts</code></sub>
+</div>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cjs%2Cts%2Cc%2Creact%2Cvite%2Ctailwind%2Cfastapi%2Csklearn%2Copencv%2Cgit%2Cvscode%2Cpostgres&amp;theme=dark">
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py%2Cjs%2Cts%2Cc%2Creact%2Cvite%2Ctailwind%2Cfastapi%2Csklearn%2Copencv%2Cgit%2Cvscode%2Cpostgres&amp;theme=light">
-  <img src="https://skillicons.dev/icons?i=py%2Cjs%2Cts%2Cc%2Creact%2Cvite%2Ctailwind%2Cfastapi%2Csklearn%2Copencv%2Cgit%2Cvscode%2Cpostgres&amp;theme=dark" alt="Tech Stack" />
-</picture>
+<br>
 
-<sub>NumPy · SciPy · MediaPipe · HeartPy · Recharts</sub>
-
----
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/iam-tanveer/iam-tanveer/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/iam-tanveer/iam-tanveer/output/github-contribution-grid-snake.svg" />
-  <img alt="Contribution Snake" src="https://raw.githubusercontent.com/iam-tanveer/iam-tanveer/output/github-contribution-grid-snake-dark.svg" width="100%" />
-</picture>
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/iam-tanveer/iam-tanveer/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/iam-tanveer/iam-tanveer/output/github-contribution-grid-snake.svg" />
+    <img alt="Contribution Snake" src="https://raw.githubusercontent.com/iam-tanveer/iam-tanveer/output/github-contribution-grid-snake-dark.svg" width="100%" />
+  </picture>
+</div>
