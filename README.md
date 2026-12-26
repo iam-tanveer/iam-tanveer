@@ -1,4 +1,4 @@
-﻿<div align="center">
+<div align="center">
 
 # Tanveer Singh
 
@@ -6,13 +6,7 @@
 
 <br><br>
 
-<a href="https://iamtanveer.me">
-  <img src="https://img.shields.io/badge/iamtanveer.me-161B22?style=for-the-badge&amp;logo=safari&amp;logoColor=7AA2F7" alt="iamtanveer.me" />
-</a>
-&nbsp;
-<a href="mailto:tanveer527@outlook.com">
-  <img src="https://img.shields.io/badge/email-161B22?style=for-the-badge&amp;logo=maildotru&amp;logoColor=7AA2F7" alt="Email" />
-</a>
+<a href="https://iamtanveer.me"><img src="https://img.shields.io/badge/iamtanveer.me-161B22?style=for-the-badge&amp;logo=safari&amp;logoColor=7AA2F7" alt="iamtanveer.me" /></a>&nbsp;<a href="mailto:tanveer527@outlook.com"><img src="https://img.shields.io/badge/email-161B22?style=for-the-badge&amp;logo=maildotru&amp;logoColor=7AA2F7" alt="Email" /></a>
 
 </div>
 
@@ -21,7 +15,7 @@
 ```yaml
 tanveer:
   location: Edmonton, AB
-  studying: B.Sc. Computer Science (Physics Minor) @ MacEwan University
+  studying: B.Sc. CS (Physics Minor) @ MacEwan
   focus:    [applied-ml, computer-vision, quantitative-systems]
   site:     https://iamtanveer.me
 ```
